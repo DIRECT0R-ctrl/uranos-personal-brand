@@ -1,0 +1,172 @@
+/* =========================
+   Reset + Base
+========================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; 
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    color: #ffffff;
+    background: linear-gradient(135deg, #0b0c10 0%, #1b2735 40%, #090a0f 100%);
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+
+/* =========================
+   Header
+========================= */
+.main-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo img {
+    height: 80px;
+    width: auto;
+    border-radius: 15px;
+    margin: 20px;
+}
+
+nav {
+    display: flex;
+    gap: 30px;
+    margin: 20px;
+}
+
+nav a {
+    color: #ffffff;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+nav a:hover {
+    color: #00e5ff;
+    text-shadow: 0 0 8px #00e5ff;
+}
+
+/* =========================
+   Hero Section
+========================= */
+.hero {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 120px 20px 0 20px; /* top padding = header + breathing room */
+}
+
+.hero h1 {
+    font-family: "Playfair Display", Georgia, serif;
+    font-size: 3rem;
+    font-weight: 600;
+    letter-spacing: 1px;
+    margin-bottom: 10px;
+}
+
+.hero p {
+    color: #a0a0a0;
+    font-size: 1.1rem;
+    margin-bottom: 30px;
+    font-family: "Playfair Display", Georgia, serif;
+}
+
+/* =========================
+   Buttons
+========================= */
+.btn {
+    color: #fff;
+    background: transparent;
+    border: 1.5px solid #00bcd4;
+    padding: 12px 30px;
+    border-radius: 25px;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.btn:hover {
+    background: #00bcd4;
+    color: #0b0c10;
+}
+
+/* =========================
+   Responsive
+========================= */
+@media(max-width:768px){
+    .main-header {
+        padding: 20px;
+    }
+
+    nav {
+        margin-top: 10px;
+        gap: 20px;
+    }
+
+    .hero {
+        padding: 140px 20px 0 20px; /* a bit more space for smaller screens */
+    }
+
+    .hero h1 {
+        font-size: 2.2rem;
+    }
+
+    .hero p {
+        font-size: 1rem;
+    }
+}
+
+.main-footer {
+    background: #0b0c10;
+    color: #ffffff;
+    padding: 50px 20px 30px 20px;
+    text-align: center;
+    display-flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+.footer-log img{
+    height: 40px;
+    width: auto;
+}
+
+.footer-link a,
+.footer-social a {
+    color: #a0a0a0;
+    text-decoration: none;
+    margin: 0 10px;
+    transition: all 0.9s ease;
+    font-weight: 500;
+}
+
+.footer-link a:hover,
+.footer-social a:hover {
+    color: #00e5ff;
+    text-shadow: 0 0 6px #00e5ff;
+
+}
+
+footer-copy {
+    color : #666666;
+    font-size: 0.9rem;
+}
+
+@media(max-width:768px){
+    .footer-container {
+        flex-direction: column;
+        text-align: center;
+        gap: 15px;
+    }
+
+    .footer-links a,
+    .footer-social a {
+        margin: 5px;
+    }
+}
+
